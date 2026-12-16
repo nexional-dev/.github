@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://nexional.com/?ref=github-org-readme">
-  <img src="https://raw.githubusercontent.com/nexional-dev/.github/main/profile/banner.webp" alt="Nexional: AI agents that answer, sell and automate" width="100%">
+  <img src="https://raw.githubusercontent.com/nexional-dev/.github/main/profile/banner.webp" alt="Nexional logo with its channels, integrations and modules connected to it" width="100%">
 </a>
 
 ### AI agents, automation and omnichannel messaging for businesses.
