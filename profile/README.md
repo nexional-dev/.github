@@ -99,7 +99,7 @@ Each key carries only the permissions it needs, and never more than the person w
 
 ## Get started
 
-1. [Create your account](https://app.nexional.com) and go to **Empresa → Desarrolladores** (Business → Developers).
+1. [Create your account](https://app.nexional.com) and go to **Business → Developers**.
 2. Create a test key (`nxk_test_...`) and run `export NEXIONAL_API_KEY=nxk_test_...`
 3. Paste any of the snippets above, or install an SDK.
 
